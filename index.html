@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Mohammed-Ali Cherraoui — full-stack and AI developer based in Safi, Morocco." />
+  <title>Mohammed-Ali Cherraoui — Portfolio (XP)</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!--
+    ============================================================
+    PORTFOLIO — WINDOWS XP-INSPIRED DESKTOP
+    ------------------------------------------------------------
+    Open index.html directly in a browser. No build step needed.
+
+    QUICK EDIT GUIDE
+    - Portrait photo  : place file at assets/portrait.jpg  (auto-detected)
+    - CV / Resume     : place file at assets/cv.pdf       (Download CV button)
+    - Placeholder links: search for  TODO:  in this file
+    - Hobbies list    : search for  id="hobbies-list"
+    - Article cards   : search for  id="articles-grid"
+    - Thoughts/blog   : search for  id="thoughts-doc"
+    ============================================================
+  -->
+</head>
+<body>
+  <a class="skip-link" href="#taskbar-start">Skip to Start menu</a>
+
+  <!-- ============ DESKTOP ============ -->
+  <main class="desktop" id="desktop" aria-label="Portfolio desktop">
+
+    <!-- Desktop icons (each opens a window) -->
+    <div class="desktop-icons" role="list" aria-label="Desktop icons">
+
+      <button type="button" class="desktop-icon" role="listitem" data-app="about" aria-label="Open About Me">
+        <span class="icon-art" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><defs><linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe0b8"/><stop offset="1" stop-color="#e8b07c"/></linearGradient><linearGradient id="g-shirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5aa0ee"/><stop offset="1" stop-color="#1e5bb8"/></linearGradient></defs><ellipse cx="24" cy="43" rx="16" ry="4" fill="rgba(0,0,0,.25)"/><path d="M8 44c0-9 7.2-14 16-14s16 5 16 14H8z" fill="url(#g-shirt)"/><circle cx="24" cy="17" r="11" fill="url(#g-skin)"/><path d="M13 15c0-8 5-12 11-12s11 4 11 12c0-4-4-6-11-6s-11 2-11 6z" fill="#4a3423"/><circle cx="20" cy="18" r="1.6" fill="#3b2a1c"/><circle cx="28" cy="18" r="1.6" fill="#3b2a1c"/><path d="M20 23c2 2 6 2 8 0" stroke="#b06a4a" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M18 34l6 5 6-5" fill="#dfeeff" opacity=".9"/></svg>
+        </span>
+        <span class="icon-label">About Me</span>
+      </button>
+
+      <button type="button" class="desktop-icon" role="listitem" data-app="projects" aria-label="Open Projects">
+        <span class="icon-art" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><defs><linearGradient id="g-fold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe28a"/><stop offset="1" stop-color="#e8a625"/></linearGradient><linearGradient id="g-globe" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ec8f5"/><stop offset="1" stop-color="#1e6fc4"/></linearGradient></defs><ellipse cx="24" cy="43" rx="16" ry="4" fill="rgba(0,0,0,.25)"/><path d="M4 14a2 2 0 012-2h12l4 4h20a2 2 0 012 2v22a2 2 0 01-2 2H6a2 2 0 01-2-2V14z" fill="url(#g-fold)"/><path d="M4 18h40v22a2 2 0 01-2 2H6a2 2 0 01-2-2V18z" fill="#f6c44f"/><circle cx="24" cy="29" r="10" fill="url(#g-globe)"/><path d="M14 29h20M24 19c4 5 4 15 0 20M24 19c-4 5-4 15 0 20" stroke="#d7f0ff" stroke-width="1.4" fill="none"/><circle cx="20" cy="25" r="2.5" fill="#7ab52a" opacity=".85"/><circle cx="28" cy="33" r="3" fill="#7ab52a" opacity=".85"/></svg>
+        </span>
+        <span class="icon-label">Projects</span>
+      </button>
+
+      <button type="button" class="desktop-icon" role="listitem" data-app="skills" aria-label="Open Skills">
+        <span class="icon-art" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><defs><linearGradient id="g-chart" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1e6fc4"/><stop offset="1" stop-color="#7ec8f5"/></linearGradient></defs><ellipse cx="24" cy="43" rx="16" ry="4" fill="rgba(0,0,0,.25)"/><rect x="8" y="8" width="32" height="30" rx="3" fill="#f4f2e6" stroke="#8a7f5c" stroke-width="1.5"/><rect x="8" y="8" width="32" height="7" rx="3" fill="#2a6fd6"/><rect x="13" y="27" width="6" height="8" fill="#e8a625"/><rect x="21" y="21" width="6" height="14" fill="#3faa3f"/><rect x="29" y="17" width="6" height="18" fill="url(#g-chart)"/><path d="M12 38h26" stroke="#6b6250" stroke-width="1.5"/></svg>
+        </span>
+        <span class="icon-label">Skills</span>
+      </button>
+
+      <button type="button" class="desktop-icon" role="listitem" data-app="experience" aria-label="Open Experience">
+        <span class="icon-art" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><defs><linearGradient id="g-case" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c78a45"/><stop offset="1" stop-color="#8a5320"/></linearGradient></defs><ellipse cx="24" cy="43" rx="16" ry="4" fill="rgba(0,0,0,.25)"/><path d="M18 14v-2a3 3 0 013-3h6a3 3 0 013 3v2" stroke="#5b3a15" stroke-width="3" fill="none"/><rect x="6" y="14" width="36" height="24" rx="3" fill="url(#g-case)"/><rect x="6" y="22" width="36" height="5" fill="#5b3a15" opacity=".55"/><rect x="20" y="21" width="8" height="7" rx="1.5" fill="#e8c98a" stroke="#5b3a15" stroke-width="1.2"/><rect x="8" y="16" width="32" height="3" fill="#e8c98a" opacity=".35"/></svg>
+        </span>
+        <span class="icon-label">Experience</span>
+      </button>
+
+      <button type="button" class="desktop-icon" role="listitem" data-app="education" aria-label="Open Education">
+        <span class="icon-art" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><defs><linearGradient id="g-cap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4d8f"/><stop offset="1" stop-color="#16204a"/></linearGradient></defs><ellipse cx="24" cy="43" rx="16" ry="4" fill="rgba(0,0,0,.25)"/><path d="M24 10L4 19l20 9 20-9-20-9z" fill="url(#g-cap)"/><path d="M12 23v9c0 3 5.5 6 12 6s12-3 12-6v-9l-12 5.5L12 23z" fill="#2a3a72"/><path d="M42 20v11" stroke="#e8a625" stroke-width="2" stroke-linecap="round"/><circle cx="42" cy="33" r="3" fill="#e8a625"/></svg>
+        </span>
+        <span class="icon-label">Education</span>
+      </button>
+
+      <button type="button" class="desktop-icon" role="listitem" data-app="articles" aria-label="Open Articles">
+        <span class="icon-art" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><defs><linearGradient id="g-news" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d8d4c2"/></linearGradient></defs><ellipse cx="24" cy="43" rx="16" ry="4" fill="rgba(0,0,0,.25)"/><rect x="8" y="8" width="30" height="32" rx="2" fill="url(#g-news)" stroke="#8a7f5c" stroke-width="1.5"/><rect x="8" y="8" width="30" height="8" fill="#2a6fd6"/><rect x="11" y="19" width="12" height="10" fill="#9ec6ef"/><rect x="25" y="19" width="10" height="2.5" fill="#6b6250"/><rect x="25" y="24" width="10" height="2.5" fill="#6b6250"/><rect x="25" y="29" width="10" height="2.5" fill="#6b6250"/><rect x="11" y="32" width="24" height="2.5" fill="#a39a80"/><rect x="11" y="36" width="24" height="2.5" fill="#a39a80"/><rect x="38" y="14" width="3" height="22" rx="1" fill="#e8a625"/></svg>
+        </span>
+        <span class="icon-label">Articles</span>
+      </button>
+
+      <button type="button" class="desktop-icon" role="listitem" data-app="hobbies" aria-label="Open Hobbies">
+        <span class="icon-art" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><defs><linearGradient id="g-heart" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a9a"/><stop offset="1" stop-color="#d63a55"/></linearGradient></defs><ellipse cx="24" cy="43" rx="16" ry="4" fill="rgba(0,0,0,.25)"/><path d="M24 38S8 28 8 17.5C8 12.3 12 8.5 17 8.5c3.2 0 5.7 1.7 7 4 1.3-2.3 3.8-4 7-4 5 0 9 3.8 9 9C40 28 24 38 24 38z" fill="url(#g-heart)"/><path d="M15 15c1.5-2 4-2.5 6-1.5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" opacity=".7"/><circle cx="34" cy="14" r="4" fill="#e8a625"/><path d="M34 11.5v5M31.5 14h5" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </span>
+        <span class="icon-label">Hobbies</span>
+      </button>
+
+      <button type="button" class="desktop-icon" role="listitem" data-app="thoughts" aria-label="Open Thoughts">
+        <span class="icon-art" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><defs><linearGradient id="g-note" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e6e1cf"/></linearGradient></defs><ellipse cx="24" cy="43" rx="16" ry="4" fill="rgba(0,0,0,.25)"/><rect x="10" y="7" width="28" height="34" rx="2" fill="url(#g-note)" stroke="#8a7f5c" stroke-width="1.5"/><path d="M10 12h28" stroke="#2a6fd6" stroke-width="2"/><path d="M16 7v5M24 7v5M32 7v5" stroke="#8a7f5c" stroke-width="1.5"/><path d="M15 19h18M15 24h18M15 29h13" stroke="#a39a80" stroke-width="2" stroke-linecap="round"/><path d="M30 32l9-9 4 4-9 9-5 1 1-5z" fill="#e8a625" stroke="#8a5320" stroke-width="1.2" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="icon-label">Thoughts</span>
+      </button>
+
+      <button type="button" class="desktop-icon" role="listitem" data-app="languages" aria-label="Open Languages">
+        <span class="icon-art" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><defs><linearGradient id="g-bub1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ec8f5"/><stop offset="1" stop-color="#1e6fc4"/></linearGradient><linearGradient id="g-bub2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9be08a"/><stop offset="1" stop-color="#3faa3f"/></linearGradient></defs><ellipse cx="24" cy="43" rx="16" ry="4" fill="rgba(0,0,0,.25)"/><path d="M6 10h24a3 3 0 013 3v12a3 3 0 01-3 3H16l-7 6v-6H6a3 3 0 01-3-3V13a3 3 0 013-3z" fill="url(#g-bub1)" transform="translate(2,0)"/><text x="17" y="25" font-family="Tahoma,sans-serif" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">A</text><path d="M20 26h20a3 3 0 013 3v9a3 3 0 01-3 3h-4v5l-6-5H20a3 3 0 01-3-3v-9a3 3 0 013-3z" fill="url(#g-bub2)"/><text x="31" y="38" font-family="Tahoma,sans-serif" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">ع</text></svg>
+        </span>
+        <span class="icon-label">Languages</span>
+      </button>
+
+      <button type="button" class="desktop-icon" role="listitem" data-app="contact" aria-label="Open Contact">
+        <span class="icon-art" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><defs><linearGradient id="g-env" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d8d4c2"/></linearGradient><linearGradient id="g-flap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f5ea"/><stop offset="1" stop-color="#c9c3ac"/></linearGradient></defs><ellipse cx="24" cy="43" rx="16" ry="4" fill="rgba(0,0,0,.25)"/><rect x="5" y="12" width="38" height="26" rx="2.5" fill="url(#g-env)" stroke="#8a7f5c" stroke-width="1.5"/><path d="M5 14l19 14L43 14" fill="url(#g-flap)" stroke="#8a7f5c" stroke-width="1.5" stroke-linejoin="round"/><path d="M5 37l13-11M43 37L30 26" stroke="#a39a80" stroke-width="1.4"/><circle cx="37" cy="13" r="6" fill="#d63a55"/><path d="M34.5 13h5M37 10.5v5" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </span>
+        <span class="icon-label">Contact</span>
+      </button>
+
+    </div><!-- /.desktop-icons -->
+
+    <!-- ============ WINDOWS ============ -->
+    <!-- Each window: titlebar (icon + title + min/max/close) + body + resize grip -->
+
+    <!-- ---- About Me ---- -->
+    <section class="window" data-app="about" role="dialog" aria-labelledby="title-about" hidden style="--w: 520px;">
+      <header class="titlebar">
+        <span class="titlebar-icon" aria-hidden="true"></span>
+        <h2 class="titlebar-title" id="title-about">About Me</h2>
+        <div class="titlebar-buttons">
+          <button type="button" class="tb-btn tb-min" aria-label="Minimize About Me"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="2" y="7" width="6" height="2" fill="currentColor"/></svg></button>
+          <button type="button" class="tb-btn tb-max" aria-label="Maximize About Me"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="1.5" y="1.5" width="7" height="7" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="1.5" y="1.5" width="7" height="2" fill="currentColor"/></svg></button>
+          <button type="button" class="tb-btn tb-close" aria-label="Close About Me"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 2l6 6M8 2L2 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+        </div>
+      </header>
+      <div class="window-body">
+        <div class="about-layout">
+          <!-- PORTRAIT: drop your photo at assets/portrait.jpg to replace the placeholder -->
+          <figure class="portrait-frame">
+            <img src="assets/portrait.jpg" alt="Portrait of Mohammed-Ali Cherraoui"
+                 onerror="this.closest('.portrait-frame').classList.add('is-missing'); this.remove();" />
+            <figcaption class="portrait-fallback" aria-hidden="true">
+              <span class="portrait-initials">MC</span>
+              <span class="portrait-hint">Place your photo at<br /><code>assets/portrait.jpg</code></span>
+            </figcaption>
+          </figure>
+          <div class="about-copy">
+            <p class="lead">Salam! I'm <strong>Mohammed-Ali Cherraoui</strong> — a full-stack and AI developer based in Safi, Morocco.</p>
+            <p>
+              I'm currently training as an <strong>AI Developer at YouCode–UM6P</strong>, where I build
+              data-driven products and intelligent systems while sharpening my software-engineering craft.
+              Before that, I spent two years freelancing on Fiverr, shipping <strong>20+ applications</strong>
+              for international clients and learning how to turn rough ideas into reliable, well-crafted software.
+            </p>
+            <p>
+              I'm most at home where full-stack development meets AI: real-time messaging platforms,
+              automated data pipelines, and machine-learning models deployed behind clean, useful interfaces.
+              I care about clear code, honest communication, and products that people actually enjoy using.
+            </p>
+            <p>
+              Outside the terminal you'll usually find me reading, exploring new tech, or enjoying time
+              with friends and family. If you'd like to build something together — say hello!
+            </p>
+            <p class="about-meta">
+              <span class="badge badge-blue">Full-stack</span>
+              <span class="badge badge-green">AI / Data</span>
+              <span class="badge badge-orange">Safi, Morocco</span>
+              <!-- CV: place your file at assets/cv.pdf -->
+              <a class="btn-xp" href="assets/cv.pdf" download>Download CV (PDF)</a>
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="resize-grip" role="separator" aria-label="Resize window" aria-orientation="horizontal"></div>
+    </section>
+
+    <!-- ---- Projects ---- -->
+    <section class="window" data-app="projects" role="dialog" aria-labelledby="title-projects" hidden style="--w: 640px;">
+      <header class="titlebar">
+        <span class="titlebar-icon" aria-hidden="true"></span>
+        <h2 class="titlebar-title" id="title-projects">Projects</h2>
+        <div class="titlebar-buttons">
+          <button type="button" class="tb-btn tb-min" aria-label="Minimize Projects"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="2" y="7" width="6" height="2" fill="currentColor"/></svg></button>
+          <button type="button" class="tb-btn tb-max" aria-label="Maximize Projects"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="1.5" y="1.5" width="7" height="7" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="1.5" y="1.5" width="7" height="2" fill="currentColor"/></svg></button>
+          <button type="button" class="tb-btn tb-close" aria-label="Close Projects"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 2l6 6M8 2L2 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+        </div>
+      </header>
+      <div class="window-body">
+        <p class="section-intro">
+          Three featured builds from 2026 — part of <strong>20+ total projects</strong> delivered across
+          freelancing, internships and personal R&amp;D.
+        </p>
+
+        <article class="project-card">
+          <h3>LinkUp</h3>
+          <p>A real-time social messaging platform with live conversations, presence and notifications,
+             built end-to-end with Laravel, JavaScript and PostgreSQL over WebSockets.</p>
+          <ul class="tag-row" aria-label="Tech stack">
+            <li class="tag">Laravel</li><li class="tag">JavaScript</li><li class="tag">PostgreSQL</li><li class="tag">WebSockets</li>
+          </ul>
+          <!-- TODO: replace href with the live demo or repository URL -->
+          <p><a class="btn-xp" href="#" target="_blank" rel="noopener">View project ↗</a></p>
+        </article>
+
+        <article class="project-card">
+          <h3>Meteor</h3>
+          <p>An automated ETL pipeline that scores weather risk for logistics operations. Ingests and
+             transforms data through a Medallion architecture (bronze → silver → gold) and surfaces
+             insights in an interactive Streamlit dashboard.</p>
+          <ul class="tag-row" aria-label="Tech stack">
+            <li class="tag">Airflow</li><li class="tag">PostgreSQL</li><li class="tag">Streamlit</li><li class="tag">Medallion</li><li class="tag">Python</li>
+          </ul>
+          <!-- TODO: replace href with the live demo or repository URL -->
+          <p><a class="btn-xp" href="#" target="_blank" rel="noopener">View project ↗</a></p>
+        </article>
+
+        <article class="project-card">
+          <h3>Carsify</h3>
+          <p>A machine-learning app for automobile price estimation, comparing XGBoost and Random Forest
+             models and deployed as a Streamlit web app anyone can use.</p>
+          <ul class="tag-row" aria-label="Tech stack">
+            <li class="tag">Python</li><li class="tag">XGBoost</li><li class="tag">Random Forest</li><li class="tag">Streamlit</li>
+          </ul>
+          <!-- TODO: replace href with the live demo or repository URL -->
+          <p><a class="btn-xp" href="#" target="_blank" rel="noopener">View project ↗</a></p>
+        </article>
+
+        <article class="project-card project-card--extra">
+          <h3>Heritage GIS — ANEP internship</h3>
+          <p>A microservices platform for heritage/geographic data, built during my internship at ANEP
+             with Spring Boot services, a React front end and PostGIS spatial queries.</p>
+          <ul class="tag-row" aria-label="Tech stack">
+            <li class="tag">Spring Boot</li><li class="tag">React</li><li class="tag">PostGIS</li><li class="tag">Microservices</li>
+          </ul>
+          <!-- TODO: replace href with write-up or repository URL -->
+          <p><a class="btn-xp" href="#" target="_blank" rel="noopener">View project ↗</a></p>
+        </article>
+      </div>
+      <div class="resize-grip" role="separator" aria-label="Resize window" aria-orientation="horizontal"></div>
+    </section>
+
+    <!-- ---- Skills ---- -->
+    <section class="window" data-app="skills" role="dialog" aria-labelledby="title-skills" hidden style="--w: 560px;">
+      <header class="titlebar">
+        <span class="titlebar-icon" aria-hidden="true"></span>
+        <h2 class="titlebar-title" id="title-skills">Skills</h2>
+        <div class="titlebar-buttons">
+          <button type="button" class="tb-btn tb-min" aria-label="Minimize Skills"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="2" y="7" width="6" height="2" fill="currentColor"/></svg></button>
+          <button type="button" class="tb-btn tb-max" aria-label="Maximize Skills"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="1.5" y="1.5" width="7" height="7" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="1.5" y="1.5" width="7" height="2" fill="currentColor"/></svg></button>
+          <button type="button" class="tb-btn tb-close" aria-label="Close Skills"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 2l6 6M8 2L2 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+        </div>
+      </header>
+      <div class="window-body">
+        <p class="section-intro">Tools and technologies I use day-to-day, grouped by category.</p>
+
+        <section class="skill-group">
+          <h3 class="skill-group-title">Languages</h3>
+          <ul class="tag-row"><li class="tag">JavaScript</li><li class="tag">PHP</li><li class="tag">Python</li><li class="tag">Java</li><li class="tag">SQL</li><li class="tag">HTML5</li><li class="tag">CSS3</li></ul>
+        </section>
+
+        <section class="skill-group">
+          <h3 class="skill-group-title">Backend</h3>
+          <ul class="tag-row"><li class="tag">Laravel</li><li class="tag">Spring Boot</li><li class="tag">REST APIs</li><li class="tag">WebSockets</li><li class="tag">Microservices</li></ul>
+        </section>
+
+        <section class="skill-group">
+          <h3 class="skill-group-title">Frontend</h3>
+          <ul class="tag-row"><li class="tag">React</li><li class="tag">Responsive UI</li><li class="tag">Vanilla JS</li><li class="tag">Accessible HTML</li></ul>
+        </section>
+
+        <section class="skill-group">
+          <h3 class="skill-group-title">AI / Data</h3>
+          <ul class="tag-row"><li class="tag">Machine Learning</li><li class="tag">XGBoost</li><li class="tag">Random Forest</li><li class="tag">Pandas</li><li class="tag">Airflow</li><li class="tag">ETL / Medallion</li><li class="tag">Streamlit</li></ul>
+        </section>
+
+        <section class="skill-group">
+          <h3 class="skill-group-title">Databases</h3>
+          <ul class="tag-row"><li class="tag">PostgreSQL</li><li class="tag">PostGIS</li><li class="tag">MySQL</li></ul>
+        </section>
+
+        <section class="skill-group">
+          <h3 class="skill-group-title">DevOps / Tools</h3>
+          <ul class="tag-row"><li class="tag">Git</li><li class="tag">Linux</li><li class="tag">Docker</li><li class="tag">CI/CD basics</li><li class="tag">IntelliJ IDEA</li><li class="tag">VS Code</li><li class="tag">Postman</li></ul>
+        </section>
+      </div>
+      <div class="resize-grip" role="separator" aria-label="Resize window" aria-orientation="horizontal"></div>
+    </section>
+
+    <!-- ---- Experience ---- -->
+    <section class="window" data-app="experience" role="dialog" aria-labelledby="title-experience" hidden style="--w: 560px;">
+      <header class="titlebar">
+        <span class="titlebar-icon" aria-hidden="true"></span>
+        <h2 class="titlebar-title" id="title-experience">Experience</h2>
+        <div class="titlebar-buttons">
+          <button type="button" class="tb-btn tb-min" aria-label="Minimize Experience"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="2" y="7" width="6" height="2" fill="currentColor"/></svg></button>
+          <button type="button" class="tb-btn tb-max" aria-label="Maximize Experience"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="1.5" y="1.5" width="7" height="7" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="1.5" y="1.5" width="7" height="2" fill="currentColor"/></svg></button>
+          <button type="button" class="tb-btn tb-close" aria-label="Close Experience"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 2l6 6M8 2L2 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+        </div>
+      </header>
+      <div class="window-body">
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-date">May – July 2026</div>
+            <div class="timeline-content">
+              <h3>Software Engineering Intern</h3>
+              <p class="timeline-org">ANEP — Rabat, Morocco</p>
+              <p>Designed and built a heritage GIS platform using a microservices architecture:
+                 Spring Boot services, a React front end and PostGIS for spatial data. Gained
+                 hands-on experience with service boundaries, APIs and real production data.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-date">Nov 2022 – Nov 2024</div>
+            <div class="timeline-content">
+              <h3>Freelance Full-Stack Developer</h3>
+              <p class="timeline-org">Fiverr — Remote, international clients</p>
+              <p>Delivered <strong>20+ applications</strong> for clients around the world, covering the
+                 full stack from database design to polished front ends. Maintained a
+                 <strong>95%+ client satisfaction</strong> rate through clear communication and dependable delivery.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+      <div class="resize-grip" role="separator" aria-label="Resize window" aria-orientation="horizontal"></div>
+    </section>
+
+    <!-- ---- Education ---- -->
+    <section class="window" data-app="education" role="dialog" aria-labelledby="title-education" hidden style="--w: 540px;">
+      <header class="titlebar">
+        <span class="titlebar-icon" aria-hidden="true"></span>
+        <h2 class="titlebar-title" id="title-education">Education</h2>
+        <div class="titlebar-buttons">
+          <button type="button" class="tb-btn tb-min" aria-label="Minimize Education"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="2" y="7" width="6" height="2" fill="currentColor"/></svg></button>
+          <button type="button" class="tb-btn tb-max" aria-label="Maximize Education"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="1.5" y="1.5" width="7" height="7" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="1.5" y="1.5" width="7" height="2" fill="currentColor"/></svg></button>
+          <button type="button" class="tb-btn tb-close" aria-label="Close Education"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 2l6 6M8 2L2 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+        </div>
+      </header>
+      <div class="window-body">
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-date">2025 – ongoing</div>
+            <div class="timeline-content">
+              <h3>AI Developer Training</h3>
+              <p class="timeline-org">YouCode – UM6P</p>
+              <p>Intensive training covering full-stack development, data engineering and
+                 machine-learning engineering — from ETL pipelines to deployed ML apps.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-date">2023 – 2025</div>
+            <div class="timeline-content">
+              <h3>Licence in Computer Science</h3>
+              <p class="timeline-org">Faculté Polydisciplinaire de Safi</p>
+              <p>Foundations of software engineering, algorithms, databases and web technologies.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-date">2020 – 2023</div>
+            <div class="timeline-content">
+              <h3>DEUG (General University Diploma)</h3>
+              <p class="timeline-org">Faculté Polydisciplinaire de Safi</p>
+              <p>Two-year university studies in computing and applied sciences.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-date">2019 – 2020</div>
+            <div class="timeline-content">
+              <h3>Baccalaureate — Mathematics &amp; Science, Option B</h3>
+              <p class="timeline-org">Morocco</p>
+              <p>Secondary education diploma with a mathematics and experimental-sciences focus.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+      <div class="resize-grip" role="separator" aria-label="Resize window" aria-orientation="horizontal"></div>
+    </section>
+
+    <!-- ---- Articles ---- -->
+    <section class="window" data-app="articles" role="dialog" aria-labelledby="title-articles" hidden style="--w: 600px;">
+      <header class="titlebar">
+        <span class="titlebar-icon" aria-hidden="true"></span>
+        <h2 class="titlebar-title" id="title-articles">Articles</h2>
+        <div class="titlebar-buttons">
+          <button type="button" class="tb-btn tb-min" aria-label="Minimize Articles"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="2" y="7" width="6" height="2" fill="currentColor"/></svg></button>
+          <button type="button" class="tb-btn tb-max" aria-label="Maximize Articles"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="1.5" y="1.5" width="7" height="7" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="1.5" y="1.5" width="7" height="2" fill="currentColor"/></svg></button>
+          <button type="button" class="tb-btn tb-close" aria-label="Close Articles"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 2l6 6M8 2L2 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+        </div>
+      </header>
+      <div class="window-body">
+        <p class="section-intro">Writing on dev notes, AI, and things I learn along the way.</p>
+        <!-- ============================================================
+             TODO: EDIT ARTICLE CARDS — duplicate a card, change the
+             title, href, summary and date. Delete the ones you don't need.
+             ============================================================ -->
+        <div class="cards-grid" id="articles-grid">
+          <article class="card">
+            <h3><a href="#" class="placeholder-link" target="_blank" rel="noopener">Article title — coming soon</a></h3>
+            <p>Placeholder summary. Replace this card in <code>index.html</code> (search for <code>articles-grid</code>).</p>
+            <time datetime="2026-01">January 2026</time>
+          </article>
+          <article class="card">
+            <h3><a href="#" class="placeholder-link" target="_blank" rel="noopener">Article title — coming soon</a></h3>
+            <p>Placeholder summary. Replace this card in <code>index.html</code> (search for <code>articles-grid</code>).</p>
+            <time datetime="2026-02">February 2026</time>
+          </article>
+          <article class="card">
+            <h3><a href="#" class="placeholder-link" target="_blank" rel="noopener">Article title — coming soon</a></h3>
+            <p>Placeholder summary. Replace this card in <code>index.html</code> (search for <code>articles-grid</code>).</p>
+            <time datetime="2026-03">March 2026</time>
+          </article>
+          <article class="card">
+            <h3><a href="#" class="placeholder-link" target="_blank" rel="noopener">Article title — coming soon</a></h3>
+            <p>Placeholder summary. Replace this card in <code>index.html</code> (search for <code>articles-grid</code>).</p>
+            <time datetime="2026-04">April 2026</time>
+          </article>
+        </div>
+      </div>
+      <div class="resize-grip" role="separator" aria-label="Resize window" aria-orientation="horizontal"></div>
+    </section>
+
+    <!-- ---- Hobbies ---- -->
+    <section class="window" data-app="hobbies" role="dialog" aria-labelledby="title-hobbies" hidden style="--w: 460px;">
+      <header class="titlebar">
+        <span class="titlebar-icon" aria-hidden="true"></span>
+        <h2 class="titlebar-title" id="title-hobbies">Hobbies</h2>
+        <div class="titlebar-buttons">
+          <button type="button" class="tb-btn tb-min" aria-label="Minimize Hobbies"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="2" y="7" width="6" height="2" fill="currentColor"/></svg></button>
+          <button type="button" class="tb-btn tb-max" aria-label="Maximize Hobbies"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="1.5" y="1.5" width="7" height="7" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="1.5" y="1.5" width="7" height="2" fill="currentColor"/></svg></button>
+          <button type="button" class="tb-btn tb-close" aria-label="Close Hobbies"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 2l6 6M8 2L2 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+        </div>
+      </header>
+      <div class="window-body">
+        <p class="section-intro">A few things I enjoy outside of work.</p>
+        <!-- ============================================================
+             TODO: EDIT HOBBIES — replace the placeholder <li> items below
+             with your own (keep the same markup pattern).
+             ============================================================ -->
+        <ul class="hobby-list" id="hobbies-list">
+          <li class="hobby-item">
+            <span class="hobby-emoji" aria-hidden="true">📚</span>
+            <div><strong>Reading</strong><p>Books and articles on AI, tech and personal growth. <em>(placeholder — edit me)</em></p></div>
+          </li>
+          <li class="hobby-item">
+            <span class="hobby-emoji" aria-hidden="true">⚽</span>
+            <div><strong>Football</strong><p>Playing or watching a match with friends on the weekend. <em>(placeholder — edit me)</em></p></div>
+          </li>
+          <li class="hobby-item">
+            <span class="hobby-emoji" aria-hidden="true">🎧</span>
+            <div><strong>Music</strong><p>Exploring new playlists while coding. <em>(placeholder — edit me)</em></p></div>
+          </li>
+          <li class="hobby-item">
+            <span class="hobby-emoji" aria-hidden="true">💻</span>
+            <div><strong>Side projects</strong><p>Building small experiments just for fun. <em>(placeholder — edit me)</em></p></div>
+          </li>
+          <li class="hobby-item">
+            <span class="hobby-emoji" aria-hidden="true">☕</span>
+            <div><strong>Coffee &amp; conversations</strong><p>Good coffee, good chats, good ideas. <em>(placeholder — edit me)</em></p></div>
+          </li>
+        </ul>
+      </div>
+      <div class="resize-grip" role="separator" aria-label="Resize window" aria-orientation="horizontal"></div>
+    </section>
+
+    <!-- ---- Thoughts (Notepad) ---- -->
+    <section class="window window--notepad" data-app="thoughts" role="dialog" aria-labelledby="title-thoughts" hidden style="--w: 540px;">
+      <header class="titlebar">
+        <span class="titlebar-icon" aria-hidden="true"></span>
+        <h2 class="titlebar-title" id="title-thoughts">thoughts.txt — Notepad</h2>
+        <div class="titlebar-buttons">
+          <button type="button" class="tb-btn tb-min" aria-label="Minimize Thoughts"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="2" y="7" width="6" height="2" fill="currentColor"/></svg></button>
+          <button type="button" class="tb-btn tb-max" aria-label="Maximize Thoughts"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="1.5" y="1.5" width="7" height="7" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="1.5" y="1.5" width="7" height="2" fill="currentColor"/></svg></button>
+          <button type="button" class="tb-btn tb-close" aria-label="Close Thoughts"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 2l6 6M8 2L2 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+        </div>
+      </header>
+      <!-- Fake Notepad menu bar -->
+      <div class="notepad-menubar" aria-hidden="true">
+        <span>File</span><span>Edit</span><span>Format</span><span>View</span><span>Help</span>
+      </div>
+      <div class="window-body">
+        <!-- ============================================================
+             TODO: EDIT THOUGHTS / BLOG — replace the placeholder entries
+             inside  <div class="notepad-doc" id="thoughts-doc">
+             ============================================================ -->
+        <div class="notepad-doc" id="thoughts-doc">
+          <h3 class="notepad-entry-title">Personal reflections</h3>
+          <p>A scratchpad for ideas, lessons and notes. Update the entries below in <code>index.html</code>.</p>
+          <hr />
+          <p class="notepad-date">// Entry 1 — 2026-01-01 (placeholder)</p>
+          <p>New year, new projects. I want to write more, share more, and keep shipping
+things I'm proud of. Learning to slow down on design before jumping into code.</p>
+          <p class="notepad-date">// Entry 2 — 2026-02-14 (placeholder)</p>
+          <p>Meteor's Medallion pipeline finally clicks. The trick was treating data quality
+as a first-class concern, not an afterthought.</p>
+          <p class="notepad-date">// Entry 3 — 2026-03-20 (placeholder)</p>
+          <p>Reminder to self: clear communication beats clever code, every single time.
+Clients remember how you made them feel, not your commit messages.</p>
+          <p class="notepad-date">// Entry 4 — (add yours here)</p>
+          <p>|</p>
+        </div>
+      </div>
+      <div class="resize-grip" role="separator" aria-label="Resize window" aria-orientation="horizontal"></div>
+    </section>
+
+    <!-- ---- Languages ---- -->
+    <section class="window" data-app="languages" role="dialog" aria-labelledby="title-languages" hidden style="--w: 460px;">
+      <header class="titlebar">
+        <span class="titlebar-icon" aria-hidden="true"></span>
+        <h2 class="titlebar-title" id="title-languages">Languages</h2>
+        <div class="titlebar-buttons">
+          <button type="button" class="tb-btn tb-min" aria-label="Minimize Languages"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="2" y="7" width="6" height="2" fill="currentColor"/></svg></button>
+          <button type="button" class="tb-btn tb-max" aria-label="Maximize Languages"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="1.5" y="1.5" width="7" height="7" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="1.5" y="1.5" width="7" height="2" fill="currentColor"/></svg></button>
+          <button type="button" class="tb-btn tb-close" aria-label="Close Languages"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 2l6 6M8 2L2 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+        </div>
+      </header>
+      <div class="window-body">
+        <ul class="lang-list">
+          <li class="lang-item">
+            <span class="lang-name" lang="ar" dir="rtl">العربية <span class="lang-en">(Arabic)</span></span>
+            <span class="badge badge-green">Native</span>
+          </li>
+          <li class="lang-item">
+            <span class="lang-name" lang="fr">Français <span class="lang-en">(French)</span></span>
+            <span class="badge badge-blue">Professional</span>
+          </li>
+          <li class="lang-item">
+            <span class="lang-name">English</span>
+            <span class="badge badge-orange">Advanced</span>
+          </li>
+        </ul>
+      </div>
+      <div class="resize-grip" role="separator" aria-label="Resize window" aria-orientation="horizontal"></div>
+    </section>
+
+    <!-- ---- Contact ---- -->
+    <section class="window" data-app="contact" role="dialog" aria-labelledby="title-contact" hidden style="--w: 520px;">
+      <header class="titlebar">
+        <span class="titlebar-icon" aria-hidden="true"></span>
+        <h2 class="titlebar-title" id="title-contact">Contact</h2>
+        <div class="titlebar-buttons">
+          <button type="button" class="tb-btn tb-min" aria-label="Minimize Contact"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="2" y="7" width="6" height="2" fill="currentColor"/></svg></button>
+          <button type="button" class="tb-btn tb-max" aria-label="Maximize Contact"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="1.5" y="1.5" width="7" height="7" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="1.5" y="1.5" width="7" height="2" fill="currentColor"/></svg></button>
+          <button type="button" class="tb-btn tb-close" aria-label="Close Contact"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 2l6 6M8 2L2 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+        </div>
+      </header>
+      <div class="window-body">
+        <p class="section-intro">The fastest ways to reach me. I usually reply within a day.</p>
+
+        <ul class="contact-list">
+          <li class="contact-item">
+            <span class="contact-label">Email</span>
+            <a href="mailto:mohammedalicherraoui@gmail.com">mohammedalicherraoui@gmail.com</a>
+          </li>
+          <li class="contact-item">
+            <span class="contact-label">Phone</span>
+            <a href="tel:+212771902583">+212 771 90 25 83</a>
+          </li>
+          <li class="contact-item">
+            <span class="contact-label">GitHub</span>
+            <!-- TODO: replace with your actual GitHub profile URL -->
+            <a href="https://github.com/" target="_blank" rel="noopener">github.com/your-username ↗</a>
+          </li>
+          <li class="contact-item">
+            <span class="contact-label">LinkedIn</span>
+            <!-- TODO: replace with your actual LinkedIn profile URL -->
+            <a href="https://www.linkedin.com/in/" target="_blank" rel="noopener">linkedin.com/in/your-username ↗</a>
+          </li>
+          <li class="contact-item">
+            <span class="contact-label">À propos de moi</span>
+            <!-- TODO: replace with your about-page URL, or link to "#" to open the About window on this site -->
+            <a href="https://example.com/a-propos-de-moi" target="_blank" rel="noopener">example.com/a-propos-de-moi ↗</a>
+          </li>
+        </ul>
+
+        <div class="contact-cta">
+          <a class="btn-xp btn-xp--big" href="mailto:mohammedalicherraoui@gmail.com?subject=Hello%20Mohammed-Ali">✉ Send me an email</a>
+          <p class="hint">Or copy the address above — whatever works best for you.</p>
+        </div>
+      </div>
+      <div class="resize-grip" role="separator" aria-label="Resize window" aria-orientation="horizontal"></div>
+    </section>
+
+  </main><!-- /.desktop -->
+
+  <!-- ============ START MENU ============ -->
+  <div class="start-menu" id="start-menu" role="menu" aria-label="Start menu" hidden>
+    <div class="start-menu-header">
+      <span class="start-avatar" aria-hidden="true">MC</span>
+      <span class="start-username">Mohammed-Ali</span>
+    </div>
+    <div class="start-menu-body">
+      <!-- Apps list is populated by script.js from the desktop icons -->
+      <ul class="start-programs" id="start-programs" role="none"></ul>
+      <div class="start-menu-side" aria-hidden="true">
+        <div class="side-header">Places</div>
+        <button type="button" class="side-item" data-app="projects" role="menuitem">My Projects</button>
+        <button type="button" class="side-item" data-app="contact" role="menuitem">Contact</button>
+        <button type="button" class="side-item" data-app="thoughts" role="menuitem">My Thoughts</button>
+        <div class="side-header">Settings</div>
+        <button type="button" class="side-item side-item--muted" id="start-toggle-theme" role="menuitem">Switch background</button>
+      </div>
+    </div>
+    <div class="start-menu-footer">
+      <button type="button" class="footer-btn" id="start-log-off" role="menuitem">
+        <span class="footer-icon" aria-hidden="true">⏻</span> Turn Off Computer
+      </button>
+    </div>
+  </div>
+
+  <!-- ============ TASKBAR ============ -->
+  <footer class="taskbar" id="taskbar">
+    <button type="button" class="start-button" id="taskbar-start" aria-haspopup="menu" aria-expanded="false" aria-controls="start-menu">
+      <span class="start-logo" aria-hidden="true">
+        <svg viewBox="0 0 16 16" width="16" height="16"><rect x="1" y="1.5" width="6" height="5.5" rx="1" fill="#ff5f5f"/><rect x="8.5" y="1.5" width="6" height="5.5" rx="1" fill="#7ee06e"/><rect x="1" y="8.5" width="6" height="5.5" rx="1" fill="#6eb6ff"/><rect x="8.5" y="8.5" width="6" height="5.5" rx="1" fill="#ffd95e"/></svg>
+      </span>
+      <span class="start-text">start</span>
+    </button>
+
+    <!-- Running-app buttons are added here by script.js -->
+    <div class="task-buttons" id="task-buttons" aria-label="Running applications"></div>
+
+    <div class="system-tray">
+      <span class="tray-icon" aria-hidden="true" title="Portfolio is running">
+        <svg viewBox="0 0 16 16" width="14" height="14"><circle cx="8" cy="8" r="6" fill="#7ec8f5"/><path d="M8 2a6 6 0 010 12" fill="#1e6fc4"/><circle cx="8" cy="8" r="6" fill="none" stroke="#0b3d91" stroke-width="1"/></svg>
+      </span>
+      <span class="tray-sep" aria-hidden="true"></span>
+      <time class="tray-clock" id="tray-clock" aria-label="Current time">--:-- --</time>
+    </div>
+  </footer>
+
+  <!-- Small-screen helper hint (dismissed automatically) -->
+  <div class="mobile-hint" id="mobile-hint" hidden>
+    Tap an icon to open an app. Use the taskbar to switch between open apps.
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+Drop these files here:
+
+  portrait.jpg   your photo (About Me window - auto-detected, no code change needed)
+  cv.pdf         your CV (Download CV button in About Me)
+
+If the photo is missing, the About window shows a styled placeholder instead.
