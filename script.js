@@ -55,6 +55,12 @@
     }
   });
 
+  /* Open an app from links/buttons inside another window (e.g. About → CV). */
+  desktop.addEventListener('click', (e) => {
+    const launcher = e.target.closest('[data-open-app]');
+    if (launcher) openWindow(launcher.dataset.openApp);
+  });
+
   /* Build the Start-menu program list from the desktop icons */
   const startPrograms = document.getElementById('start-programs');
   if (startPrograms) {

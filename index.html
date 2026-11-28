@@ -14,7 +14,7 @@
 
     QUICK EDIT GUIDE
     - Portrait photo  : place file at assets/portrait.jpg  (auto-detected)
-    - CV / Resume     : place file at assets/cv.pdf       (Download CV button)
+    - CV / Resume     : two versions in assets/cvs/       (Choose CV window)
     - Placeholder links: search for  TODO:  in this file
     - Hobbies list    : search for  id="hobbies-list"
     - Article cards   : search for  id="articles-grid"
@@ -36,6 +36,13 @@
           <svg viewBox="0 0 48 48"><defs><linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe0b8"/><stop offset="1" stop-color="#e8b07c"/></linearGradient><linearGradient id="g-shirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5aa0ee"/><stop offset="1" stop-color="#1e5bb8"/></linearGradient></defs><ellipse cx="24" cy="43" rx="16" ry="4" fill="rgba(0,0,0,.25)"/><path d="M8 44c0-9 7.2-14 16-14s16 5 16 14H8z" fill="url(#g-shirt)"/><circle cx="24" cy="17" r="11" fill="url(#g-skin)"/><path d="M13 15c0-8 5-12 11-12s11 4 11 12c0-4-4-6-11-6s-11 2-11 6z" fill="#4a3423"/><circle cx="20" cy="18" r="1.6" fill="#3b2a1c"/><circle cx="28" cy="18" r="1.6" fill="#3b2a1c"/><path d="M20 23c2 2 6 2 8 0" stroke="#b06a4a" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M18 34l6 5 6-5" fill="#dfeeff" opacity=".9"/></svg>
         </span>
         <span class="icon-label">About Me</span>
+      </button>
+
+      <button type="button" class="desktop-icon" role="listitem" data-app="cv" aria-label="Open CV chooser">
+        <span class="icon-art" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><ellipse cx="24" cy="43" rx="16" ry="4" fill="rgba(0,0,0,.25)"/><path d="M10 5h21l8 8v29H10z" fill="#f8f7ee" stroke="#8a7f5c" stroke-width="1.5"/><path d="M31 5v8h8" fill="#d4e6fb" stroke="#8a7f5c" stroke-width="1.5"/><rect x="14" y="18" width="21" height="8" rx="1" fill="#2a6fd6"/><text x="24.5" y="24" font-family="Tahoma,sans-serif" font-size="6" font-weight="bold" fill="#fff" text-anchor="middle">CV</text><path d="M15 30h19M15 34h19M15 38h13" stroke="#a39a80" stroke-width="2" stroke-linecap="round"/></svg>
+        </span>
+        <span class="icon-label">My CV</span>
       </button>
 
       <button type="button" class="desktop-icon" role="listitem" data-app="projects" aria-label="Open Projects">
@@ -149,10 +156,36 @@
               <span class="badge badge-blue">Full-stack</span>
               <span class="badge badge-green">AI / Data</span>
               <span class="badge badge-orange">Safi, Morocco</span>
-              <!-- CV: place your file at assets/cv.pdf -->
-              <a class="btn-xp" href="assets/cv.pdf" download>Download CV (PDF)</a>
+              <button type="button" class="btn-xp" data-open-app="cv">Choose a CV (PDF)</button>
             </p>
           </div>
+        </div>
+      </div>
+      <div class="resize-grip" role="separator" aria-label="Resize window" aria-orientation="horizontal"></div>
+    </section>
+
+    <!-- ---- CV chooser ---- -->
+    <section class="window" data-app="cv" role="dialog" aria-labelledby="title-cv" hidden style="--w: 460px;">
+      <header class="titlebar">
+        <span class="titlebar-icon" aria-hidden="true"></span>
+        <h2 class="titlebar-title" id="title-cv">Choose a CV</h2>
+        <div class="titlebar-buttons">
+          <button type="button" class="tb-btn tb-min" aria-label="Minimize CV chooser"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="2" y="7" width="6" height="2" fill="currentColor"/></svg></button>
+          <button type="button" class="tb-btn tb-max" aria-label="Maximize CV chooser"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="1.5" y="1.5" width="7" height="7" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="1.5" y="1.5" width="7" height="2" fill="currentColor"/></svg></button>
+          <button type="button" class="tb-btn tb-close" aria-label="Close CV chooser"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 2l6 6M8 2L2 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+        </div>
+      </header>
+      <div class="window-body">
+        <p class="section-intro">Select the version that fits what you're looking for.</p>
+        <div class="cv-options">
+          <article class="cv-option">
+            <div><h3>General CV</h3><p>Software development and full-stack experience.</p></div>
+            <a class="btn-xp" href="assets/cvs/mohammed-ali_cherraoui_v2.pdf" download>Download PDF ↓</a>
+          </article>
+          <article class="cv-option">
+            <div><h3>AI developer CV</h3><p>AI, machine learning and data engineering experience.</p></div>
+            <a class="btn-xp" href="assets/cvs/mohammed-ali_cherraoui_ai_dev_v2.pdf" download>Download PDF ↓</a>
+          </article>
         </div>
       </div>
       <div class="resize-grip" role="separator" aria-label="Resize window" aria-orientation="horizontal"></div>
@@ -170,54 +203,89 @@
         </div>
       </header>
       <div class="window-body">
-        <p class="section-intro">
-          Three featured builds from 2026 — part of <strong>20+ total projects</strong> delivered across
-          freelancing, internships and personal R&amp;D.
-        </p>
+        <p class="section-intro">Selected projects across full-stack development, Android and AI / data.</p>
 
+        <h3 class="project-group-title">Featured projects</h3>
         <article class="project-card">
-          <h3>LinkUp</h3>
-          <p>A real-time social messaging platform with live conversations, presence and notifications,
-             built end-to-end with Laravel, JavaScript and PostgreSQL over WebSockets.</p>
+          <h4>LinkiUp</h4>
+          <p>A Laravel social-networking app with profiles, posts and feeds.</p>
           <ul class="tag-row" aria-label="Tech stack">
-            <li class="tag">Laravel</li><li class="tag">JavaScript</li><li class="tag">PostgreSQL</li><li class="tag">WebSockets</li>
+            <li class="tag">Laravel</li><li class="tag">Blade</li><li class="tag">PHP</li>
           </ul>
-          <!-- TODO: replace href with the live demo or repository URL -->
-          <p><a class="btn-xp" href="#" target="_blank" rel="noopener">View project ↗</a></p>
+          <p><a class="btn-xp" href="https://github.com/mo24ali/linkiUp-V0" target="_blank" rel="noopener noreferrer">View repository ↗</a></p>
         </article>
 
         <article class="project-card">
-          <h3>Meteor</h3>
-          <p>An automated ETL pipeline that scores weather risk for logistics operations. Ingests and
+          <h4>Meteor</h4>
+          <p>An automated ETL pipeline that scores weather risk across Moroccan cities. Ingests and
              transforms data through a Medallion architecture (bronze → silver → gold) and surfaces
              insights in an interactive Streamlit dashboard.</p>
           <ul class="tag-row" aria-label="Tech stack">
             <li class="tag">Airflow</li><li class="tag">PostgreSQL</li><li class="tag">Streamlit</li><li class="tag">Medallion</li><li class="tag">Python</li>
           </ul>
-          <!-- TODO: replace href with the live demo or repository URL -->
-          <p><a class="btn-xp" href="#" target="_blank" rel="noopener">View project ↗</a></p>
+          <p><a class="btn-xp" href="https://github.com/mo24ali/meteor" target="_blank" rel="noopener noreferrer">View repository ↗</a></p>
         </article>
 
         <article class="project-card">
-          <h3>Carsify</h3>
+          <h4>Carsify</h4>
           <p>A machine-learning app for automobile price estimation, comparing XGBoost and Random Forest
              models and deployed as a Streamlit web app anyone can use.</p>
           <ul class="tag-row" aria-label="Tech stack">
             <li class="tag">Python</li><li class="tag">XGBoost</li><li class="tag">Random Forest</li><li class="tag">Streamlit</li>
           </ul>
-          <!-- TODO: replace href with the live demo or repository URL -->
-          <p><a class="btn-xp" href="#" target="_blank" rel="noopener">View project ↗</a></p>
+          <p><a class="btn-xp" href="https://github.com/mo24ali/carsify" target="_blank" rel="noopener noreferrer">View repository ↗</a></p>
         </article>
 
         <article class="project-card project-card--extra">
-          <h3>Heritage GIS — ANEP internship</h3>
+          <h4>Heritage GIS — ANEP internship</h4>
           <p>A microservices platform for heritage/geographic data, built during my internship at ANEP
              with Spring Boot services, a React front end and PostGIS spatial queries.</p>
           <ul class="tag-row" aria-label="Tech stack">
             <li class="tag">Spring Boot</li><li class="tag">React</li><li class="tag">PostGIS</li><li class="tag">Microservices</li>
           </ul>
-          <!-- TODO: replace href with write-up or repository URL -->
-          <p><a class="btn-xp" href="#" target="_blank" rel="noopener">View project ↗</a></p>
+          <p>Internship project</p>
+        </article>
+
+        <h3 class="project-group-title">Android</h3>
+        <article class="project-card">
+          <h4>FreeBite</h4>
+          <p>An Android app for sharing surplus meals and reducing food waste.</p>
+          <ul class="tag-row" aria-label="Tech stack"><li class="tag">Kotlin</li><li class="tag">Android</li></ul>
+          <p><a class="btn-xp" href="https://github.com/mo24ali/FreeBite" target="_blank" rel="noopener noreferrer">View repository ↗</a></p>
+        </article>
+        <article class="project-card">
+          <h4>MyRoadr</h4>
+          <p>An Android project built with Kotlin and Firebase.</p>
+          <ul class="tag-row" aria-label="Tech stack"><li class="tag">Kotlin</li><li class="tag">Android</li><li class="tag">Firebase</li></ul>
+          <p><a class="btn-xp" href="https://github.com/mo24ali/MyRoadr" target="_blank" rel="noopener noreferrer">View repository ↗</a></p>
+        </article>
+
+        <h3 class="project-group-title">AI / Data</h3>
+        <article class="project-card">
+          <h4>BrainScan AI</h4>
+          <p>A CNN-based brain MRI classifier with a Streamlit interface for image uploads and predictions.</p>
+          <ul class="tag-row" aria-label="Tech stack"><li class="tag">Python</li><li class="tag">CNN</li><li class="tag">Streamlit</li></ul>
+          <p><a class="btn-xp" href="https://github.com/mo24ali/brainscan" target="_blank" rel="noopener noreferrer">View repository ↗</a></p>
+        </article>
+        <article class="project-card">
+          <h4>Stockify</h4>
+          <p>A stock-price forecasting experiment comparing an LSTM with a previous-close baseline.</p>
+          <ul class="tag-row" aria-label="Tech stack"><li class="tag">Python</li><li class="tag">LSTM</li><li class="tag">Jupyter</li></ul>
+          <p><a class="btn-xp" href="https://github.com/mo24ali/stockify" target="_blank" rel="noopener noreferrer">View repository ↗</a></p>
+        </article>
+
+        <h3 class="project-group-title">Full-stack</h3>
+        <article class="project-card">
+          <h4>FlowNorm</h4>
+          <p>A fintech data-normalization MVP with CSV ingestion, anomaly detection, REST APIs and a monitoring dashboard.</p>
+          <ul class="tag-row" aria-label="Tech stack"><li class="tag">FastAPI</li><li class="tag">React</li><li class="tag">PostgreSQL</li></ul>
+          <p><a class="btn-xp" href="https://github.com/mo24ali/FlowNorm" target="_blank" rel="noopener noreferrer">View repository ↗</a></p>
+        </article>
+        <article class="project-card">
+          <h4>LeetMatcher</h4>
+          <p>A student–recruiter platform built around profiles, opportunities and skills-based matching.</p>
+          <ul class="tag-row" aria-label="Tech stack"><li class="tag">Laravel</li><li class="tag">Vue.js</li><li class="tag">PHP</li></ul>
+          <p><a class="btn-xp" href="https://github.com/mo24ali/leetmatcher" target="_blank" rel="noopener noreferrer">View repository ↗</a></p>
         </article>
       </div>
       <div class="resize-grip" role="separator" aria-label="Resize window" aria-orientation="horizontal"></div>
@@ -371,31 +439,17 @@
         </div>
       </header>
       <div class="window-body">
-        <p class="section-intro">Writing on dev notes, AI, and things I learn along the way.</p>
-        <!-- ============================================================
-             TODO: EDIT ARTICLE CARDS — duplicate a card, change the
-             title, href, summary and date. Delete the ones you don't need.
-             ============================================================ -->
+        <p class="section-intro">Writing about machine learning and modern AI.</p>
         <div class="cards-grid" id="articles-grid">
           <article class="card">
-            <h3><a href="#" class="placeholder-link" target="_blank" rel="noopener">Article title — coming soon</a></h3>
-            <p>Placeholder summary. Replace this card in <code>index.html</code> (search for <code>articles-grid</code>).</p>
-            <time datetime="2026-01">January 2026</time>
+            <h3><a href="https://medium.com/@mohammedalicherraoui/the-strategic-imperative-of-transfer-learning-optimizing-compute-data-and-time-in-modern-ai-63208c24ad42" target="_blank" rel="noopener noreferrer">The Strategic Imperative of Transfer Learning: Optimizing Compute, Data, and Time in Modern AI</a></h3>
+            <p>How adapting pre-trained models can reduce data and compute needs and accelerate AI deployment.</p>
+            <time datetime="2026-10-18">October 18, 2026</time>
           </article>
           <article class="card">
-            <h3><a href="#" class="placeholder-link" target="_blank" rel="noopener">Article title — coming soon</a></h3>
-            <p>Placeholder summary. Replace this card in <code>index.html</code> (search for <code>articles-grid</code>).</p>
-            <time datetime="2026-02">February 2026</time>
-          </article>
-          <article class="card">
-            <h3><a href="#" class="placeholder-link" target="_blank" rel="noopener">Article title — coming soon</a></h3>
-            <p>Placeholder summary. Replace this card in <code>index.html</code> (search for <code>articles-grid</code>).</p>
-            <time datetime="2026-03">March 2026</time>
-          </article>
-          <article class="card">
-            <h3><a href="#" class="placeholder-link" target="_blank" rel="noopener">Article title — coming soon</a></h3>
-            <p>Placeholder summary. Replace this card in <code>index.html</code> (search for <code>articles-grid</code>).</p>
-            <time datetime="2026-04">April 2026</time>
+            <h3><a href="https://medium.com/@mohammedalicherraoui/what-makes-a-machine-learning-model-good-beyond-accuracy-5f0ad7251d1d" target="_blank" rel="noopener noreferrer">What Makes a Machine Learning Model Good? Beyond Accuracy</a></h3>
+            <p>Why precision, recall, generalization and the cost of mistakes matter alongside accuracy.</p>
+            <time datetime="2026-10-07">October 7, 2026</time>
           </article>
         </div>
       </div>
@@ -540,18 +594,15 @@ Clients remember how you made them feel, not your commit messages.</p>
           </li>
           <li class="contact-item">
             <span class="contact-label">GitHub</span>
-            <!-- TODO: replace with your actual GitHub profile URL -->
-            <a href="https://github.com/" target="_blank" rel="noopener">github.com/your-username ↗</a>
+            <a href="https://github.com/mo24ali" target="_blank" rel="noopener noreferrer">github.com/mo24ali ↗</a>
           </li>
           <li class="contact-item">
             <span class="contact-label">LinkedIn</span>
-            <!-- TODO: replace with your actual LinkedIn profile URL -->
-            <a href="https://www.linkedin.com/in/" target="_blank" rel="noopener">linkedin.com/in/your-username ↗</a>
+            <a href="https://www.linkedin.com/in/mohammed-ali-cherraoui/" target="_blank" rel="noopener noreferrer">linkedin.com/in/mohammed-ali-cherraoui ↗</a>
           </li>
           <li class="contact-item">
             <span class="contact-label">À propos de moi</span>
-            <!-- TODO: replace with your about-page URL, or link to "#" to open the About window on this site -->
-            <a href="https://example.com/a-propos-de-moi" target="_blank" rel="noopener">example.com/a-propos-de-moi ↗</a>
+            <a href="https://mo24ali.github.io/" target="_blank" rel="noopener noreferrer">mo24ali.github.io ↗</a>
           </li>
         </ul>
 

@@ -514,6 +514,14 @@ body.alt-bg .desktop::after {
 }
 
 /* --- Projects --- */
+.project-group-title {
+  margin: 18px 0 9px;
+  font-size: 13px;
+  color: var(--blue-900);
+  border-bottom: 2px solid var(--blue-500);
+  padding-bottom: 4px;
+}
+.project-group-title:first-of-type { margin-top: 0; }
 .project-card {
   position: relative;
   margin-bottom: 12px;
@@ -529,10 +537,29 @@ body.alt-bg .desktop::after {
   transform: translateY(-2px);
   box-shadow: 3px 7px 14px rgba(0, 0, 0, .18);
 }
-.project-card h3 { font-size: 15px; color: var(--blue-900); margin-bottom: 4px; }
+.project-card h4 { font-size: 15px; color: var(--blue-900); margin-bottom: 4px; }
 .project-card p { color: var(--ink-soft); font-size: 12.5px; }
 .project-card .btn-xp { margin-top: 8px; }
 .project-card--extra { border-left-color: var(--amber); }
+
+/* --- CV chooser --- */
+.cv-options { display: grid; gap: 10px; }
+.cv-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px 14px;
+  background: #fff;
+  border: 1px solid #c6c0aa;
+  border-left: 4px solid var(--blue-600);
+  border-radius: 4px;
+  box-shadow: 1px 2px 6px rgba(0, 0, 0, .1);
+}
+.cv-option h3 { font-size: 14px; color: var(--blue-900); }
+.cv-option p { font-size: 12px; color: var(--ink-soft); }
+.cv-option .btn-xp { flex: 0 0 auto; }
 
 /* --- Skills --- */
 .skill-group { margin-bottom: 12px; }
